@@ -6,9 +6,9 @@ I build systems whose correctness matters **after** the initial request succeeds
 
 ## WOVO LOVE — messaging and reliability
 
-**Ownership:** I independently design and implement the product across the React Native/Expo app, TypeScript/Deno server functions, PostgreSQL data layer, security boundaries, and development QA.
+**Role:** Full Stack AI Engineer; end-to-end product and engineering ownership in a company-associated project, spanning research, architecture, mobile app, backend, administrative console, public website and QA. The organization retains its private source and assets.
 
-**Stage:** Development environment. Not a claim of public launch or high-volume production traffic.
+**Stage:** Advanced pre-release development with DEV-environment testing. Not a claim of public launch or high-volume production traffic.
 
 ### The problem
 
@@ -47,7 +47,7 @@ The design themes transfer to API/webhook and AI-automation infrastructure: stab
 
 **Ownership:** Direct engineering of patient-search and encounter-history read APIs plus authenticated integration and reliability work. The wider team's write-automation scope is not attributed entirely to me.
 
-**Stage:** Patient-search and encounter-history services were deployed and validated within an authorized healthcare integration context.
+**Stage:** Patient-search and encounter-history services were historically deployed and validated in an authorized healthcare integration context. Current hosting and the deployment of subsequent local hardening are not established.
 
 ### The problem
 
@@ -83,9 +83,13 @@ Runtime / infrastructure
 - Implement session readiness/recovery and privacy-conscious diagnostics without publishing patient details or credentials.
 - Use deterministic regression tests and separate runtime smoke checks before treating an integration fix as complete.
 
+### Scope and validation
+
+Patient Search and Encounter History are my primary implementation contributions. I also investigated appointment-status update safety, including preserving unrelated record fields and verifying write results. Patient creation, broader appointment operations and telephone encounters are wider-team workflows; their full implementation and production deployment are not attributed solely to me.
+
 ### Quality evidence
 
-Historical checkpoints recorded **3,133 passing Patient Search tests (approximately 92.03% coverage)** and **3,004 passing Encounter History tests (approximately 92.08% coverage)**. These suites may overlap; numbers do not imply 6,137 unique tests, guaranteed uptime, or independently certified compliance.
+Historical checkpoints recorded **3,133 passing Patient Search tests (approximately 92.03% coverage)** and **3,004 passing Encounter History tests (approximately 92.08% coverage)**. These are historical regression checkpoints, not current production acceptance. The suites may overlap; counts do not establish unique-test totals, guaranteed uptime, or independently certified compliance.
 
 ### What this demonstrates
 

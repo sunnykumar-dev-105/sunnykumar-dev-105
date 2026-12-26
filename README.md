@@ -1,87 +1,83 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105/main/assets/profile-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105/main/assets/profile-hero-light.svg">
-    <img src="https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105/main/assets/profile-hero-light.svg" alt="Engineering that solves — research-led systems, products, and workflows" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
+    <img src="./assets/profile-hero-light.svg" alt="Engineering that solves — research, systems and product" width="100%">
   </picture>
 
-  <h1>Hi, I'm Sunny Kumar.</h1>
+  # Sunny Kumar
 
-  <p><strong>Backend Software Engineer · APIs &amp; Messaging Systems · Integration Reliability</strong></p>
-  <p>I take complex workflows from requirements and architecture to working software, tests, and operational diagnosis.</p>
+  **Full Stack AI Engineer · Reliable Software Systems · Applied Sustainability Research**
 
-  <p>
-    <a href="mailto:sunny.builds.dev@gmail.com"><strong>Email</strong></a>
-    &nbsp; · &nbsp;
-    <a href="https://www.linkedin.com/in/sunny-kumar-b64900275"><strong>LinkedIn</strong></a>
-    &nbsp; · &nbsp;
-    <a href="./PROJECTS.md"><strong>Projects</strong></a>
-    &nbsp; · &nbsp;
-    <a href="./BACKEND_ENGINEERING.md"><strong>Backend case notes</strong></a>
-    &nbsp; · &nbsp;
-    <a href="https://doi.org/10.1109/ICCCNT61001.2024.10725998"><strong>IEEE paper</strong></a>
-  </p>
+  I investigate complex real-world problems, turn them into well-defined product requirements, and engineer software that is useful, dependable, and verifiable.
+
+  [LinkedIn](https://www.linkedin.com/in/sunny-kumar-b64900275) · [Email](mailto:sunny.builds.dev@gmail.com) · [Project index](PROJECTS.md) · [Engineering case studies](BACKEND_ENGINEERING.md) · [IEEE publication](https://doi.org/10.1109/ICCCNT61001.2024.10725998)
+
 </div>
 
----
+## Professional engineering
 
-### What I build
+I work remotely with a US healthcare organization as a **Full Stack AI Engineer**, designing and building systems across APIs, mobile applications, cloud infrastructure, data integrity, and workflow automation.
 
-I work at the intersection of **backend APIs, real-time communication, stateful third-party integrations, and fault-tolerant workflows**. My approach begins with understanding business requirements and failure modes, then defining clear contracts, implementing the system, and testing how it behaves when things go wrong.
+| WOVO LOVE | Healthcare EHR integration |
+| :--- | :--- |
+| **Trust-first relationship technology** | **Reliable patient and encounter APIs** |
+| End-to-end product and engineering ownership spanning mobile, backend, administration and website. | Designed and implemented patient search and encounter-history services, including strict matching, pagination, authenticated integrations and recovery. |
+| React Native · Expo · TypeScript · PostgreSQL · Supabase | Python · FastAPI · HTTPX · Playwright · Docker |
+| Company-associated product in advanced pre-release development; source private. | Historically deployed and live-validated read APIs; employer source private. |
+| [Case study](BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability) | [Case study](BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis) |
 
-I am currently a remote engineer working on U.S. healthcare technology projects. I also **independently engineer WOVO LOVE end to end**, from its mobile application to its backend services, data model, security boundaries, and QA. The WOVO application remains a **private, development-stage product**—not a claimed public launch.
+## Selected public projects
 
-### Selected engineering work
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sunnykumar-dev-105/one-sky"><img src="https://raw.githubusercontent.com/sunnykumar-dev-105/one-sky/main/assets/1.png" alt="Original One Sky climate-learning artwork" width="100%"></a>
+<h3>ONE SKY · Climate and decision literacy</h3>
+<p>Three connected web experiences: place-based climate history, personal environmental decisions, and a shared digital world.</p>
+<p><strong><a href="https://sunnykumar-dev-105.github.io/one-sky/">Live experience</a></strong> · <a href="https://github.com/sunnykumar-dev-105/one-sky">Source and architecture</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sunnykumar-dev-105/jigyasa"><img src="https://raw.githubusercontent.com/sunnykumar-dev-105/jigyasa/main/public/logo.svg" alt="Jigyasa project logo" width="34%"></a>
+<h3>Jigyasa · Multilingual learning</h3>
+<p>A study companion designed to reduce language barriers in school learning, with OCR, adaptive explanations, interactive practice, and revision notes.</p>
+<p><strong><a href="https://jigyasa.skapps105.workers.dev/">Live experience</a></strong> · <a href="https://github.com/sunnykumar-dev-105/jigyasa">Source</a></p>
+</td>
+</tr>
+</table>
 
-**01 / WOVO LOVE — end-to-end product and messaging engineering**  ·  *Sole engineer; application source private*
+**Additional engineering:** [FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) — Flutter/Firebase real-estate workflow prototype · [BRSR and ESG prototypes](https://github.com/sunnykumar-dev-105/mobile_computing) — historical web and mobile sustainability engineering.
 
-Designed and developed the React Native/Expo product and its **TypeScript/Deno, Supabase Edge Functions, and PostgreSQL** backend. Implemented private one-to-one **text, voice, and moderated-photo messaging**, with server-side authorization, idempotent writes, ordered messages, retry-aware delivery, real-time updates, and asynchronous push workflows. Built database-backed safety and account lifecycle operations, including scheduled evidence preservation with integrity checks and development-environment recovery validation.
+## Research & innovation
 
-[Public landing-page repository](https://github.com/sunnykumar-dev-105/wovo-love-landing) · [Technical case notes](./BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability)
+My applied research focuses on making sustainability decisions and learning more accessible, evidence-based and actionable. I am especially interested in decision support, human-centered AI, reliable information systems, and evaluation of environmental interventions.
 
-**02 / eClinicalWorks healthcare integration — professional backend engineering**  ·  *Employer source private*
+| Recognition | Research and engineering contribution |
+| :--- | :--- |
+| **Smart India Hackathon 2023 — National winning team** | ESG-focused campus solution (SIH1372). Problem research, solution formulation, qualification presentation, use-case design and mobile application development. |
+| **Smart India Hackathon 2024 — National winning team** | Digital BRSR solution for India Post (SIH1754). Problem research, solution design, qualification presentation, AI chatbot and application contributions. |
+| **IEEE ICCCNT 2024 — Co-author** | [From Theory to Action: The Role of an ESG-focused App in Transforming Sustainability Education and Practices](https://doi.org/10.1109/ICCCNT61001.2024.10725998). Contributed to the research and theoretical framing; fieldwork was performed by teammates. |
+| **Cisco thingQbator — Top-10 finalist** | Real-estate CRM innovation prototype. |
 
-Engineered and deployed **Python/FastAPI patient-search and encounter-history APIs** integrating with a stateful EHR. Worked on authenticated session management, Playwright-assisted integration, transport and response parsing, pagination, defensive matching, fail-closed results, runtime recovery, and containerized deployment. Historical regression checkpoints recorded **3,133 patient-search** and **3,004 encounter-history** passing tests in separate suites, each with approximately **92% reported coverage**; these are **not additive unique-test counts**.
+**Research in development:** IITF Campus and Post4Planet are follow-on projects inspired by the original hackathon work. New builds and validation will be published as they become available; they are not represented as finished deployments.
 
-[Technical case notes](./BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis)
+## Technical capabilities
 
-**03 / FHAIDA CRM — real-estate operations (2025)**  ·  *Historical Flutter project*
+| Discipline | Tools & methods |
+| :--- | :--- |
+| Backend and AI-enabled workflows | Python, FastAPI, TypeScript, Deno, REST, HTTPX, structured AI integration |
+| Product engineering | React, React Native, Expo, Flutter, JavaScript, HTML/CSS |
+| Data and authorization | PostgreSQL, SQL, Supabase, Firebase, RLS, transactions, idempotency |
+| Reliability and delivery | Git, Docker, Linux, Coolify, Cloudflare Workers, Playwright, regression testing |
+| Research and problem solving | Literature-informed problem framing, requirements analysis, use-case design, evidence-based validation |
 
-Developed a real-estate CRM prototype covering leads, customer contacts, properties, task follow-ups, and business-card capture. This refers to the **original CRM project**, not a later financial-integrity or revenue-assurance implementation.
-
-[Historical public source](https://github.com/sunny1921/FHaiDA_CRM) · [Project notes](./PROJECTS.md#fhaida-crm--2025)
-
-**04 / Sustainability, research, and earlier product engineering**
-
-Built Flutter/Firebase point-of-sale workflows and explored ESG resource tracking, BRSR-related reporting, and environmental learning applications. Co-developed research-backed projects recognized by national innovation programs; published an IEEE ICCCNT 2024 paper on sustainability education.
-
-[ESG app](https://github.com/sunny1921/esg-app) · [BRSR/mobile projects](https://github.com/sunny1921/mobile_computing) · [More project context](./PROJECTS.md)
-
-### Engineering toolkit
-
-| Area | Technologies and methods |
-| :-- | :-- |
-| APIs & integrations | **Python, FastAPI, TypeScript, Deno, REST, webhooks, Playwright, HTTP, XML/JSON** |
-| Data & concurrency | **PostgreSQL, SQL, Supabase, RLS, transactions, row locks, idempotency, migrations** |
-| Messaging & operations | **Realtime events, private object storage, asynchronous dispatch, scheduled workers, retries, leases** |
-| Full-stack delivery | **React Native, Expo, React, Flutter, Docker, Linux, Coolify, Git** |
-| Quality & documentation | **pytest, SQL/Deno tests, Ruff, mypy, contract tests, security boundary tests, written engineering requirements** |
-
-### Recognition
-
-- **2× Smart India Hackathon National Winner — 2023 & 2024**
-- **Cisco ThinkQBator — Top-10 finalist**
-- **IEEE ICCCNT 2024:** [*From Theory to Action: ESG App for Sustainable Education*](https://doi.org/10.1109/ICCCNT61001.2024.10725998)
-- **B.Tech, Computer Science & Engineering** — Rajiv Gandhi Institute of Petroleum Technology (2025)
+**Education:** B.Tech in Computer Science & Engineering, Rajiv Gandhi Institute of Petroleum Technology (2025).
 
 ---
 
 <div align="center">
-
-**Interested in working together on APIs, complex integrations, reliable communication systems, or backend infrastructure?**
-
-[Email me](mailto:sunny.builds.dev@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/sunny-kumar-b64900275) · [Read my backend engineering notes](./BACKEND_ENGINEERING.md)
-
-<sub>Private client code, patient data, credentials, private mobile-app source, and sensitive infrastructure details are not published. Older public projects are linked under their historical repository/account identity. Development-stage work is not presented as production-scale deployment.</sub>
-
+<strong>Engineering for meaningful, measurable problems.</strong><br>
+<a href="PROJECTS.md">Explore the project portfolio</a> · <a href="BACKEND_ENGINEERING.md">Read the engineering decisions</a> · <a href="mailto:sunny.builds.dev@gmail.com">Get in touch</a>
 </div>
+
+<sub>Public projects, historical prototypes and confidential employer work are clearly distinguished. Private company source, user records and patient data are not published here. Proposed impact is not presented as measured impact.</sub>

@@ -1,78 +1,67 @@
-# Selected Engineering Work
+# Project portfolio
 
-A technical overview of the projects behind [my profile](./README.md) and backend-engineering resume. I distinguish **deployed professional workflows**, **verified development-stage systems**, and **historical prototypes**. Confidential source, credentials, and user/patient data are not shared.
+[Profile](README.md) · [Technical case studies](BACKEND_ENGINEERING.md) · [Publication](https://doi.org/10.1109/ICCCNT61001.2024.10725998)
 
-## WOVO LOVE — sole engineer, end-to-end development
+My work starts with a real problem, then connects requirements, product design, architecture, implementation and evaluation. This index distinguishes personal public projects, team research and confidential employer work.
 
-**Status:** Private, development-stage mobile product and backend; not a public production launch.
+## Professional product and systems engineering
 
-**What I owned:** I designed and built the WOVO LOVE application independently, from product requirements and cross-platform interface design to TypeScript/Deno APIs, Supabase/PostgreSQL data modeling, authorization, backend workflows, testing, and development-environment QA.
+### WOVO LOVE — relationship technology
 
-**Engineering scope**
-- React Native/Expo mobile client, reusable UI states, onboarding/discovery interactions, and accessible experiences.
-- Supabase Edge Functions, PostgreSQL migrations and RPCs, row-level security, and server-enforced relationship-state authorization.
-- Private one-to-one text, voice, and moderated-photo messaging with request idempotency, message sequencing, real-time updates, controlled media access, and asynchronous notifications.
-- Durable safety/admin workflows with scheduled workers, leases, retry handling, SHA-256-verified evidence preservation, staff authorization, audit history, and account-lifecycle controls.
-- Failure-oriented SQL, Deno, and client testing, including database concurrency scenarios and development-environment recovery exercises.
+**Role:** Full Stack AI Engineer; end-to-end product and engineering ownership within a company-associated project.
+**Status:** Advanced pre-release development and internal DEV testing. A public production launch is not claimed.
 
-**Engineering emphasis:** A reliable messaging product must protect privacy and maintain correct outcomes under retries, concurrent actions, deletion, intermittent networks, and failed background tasks.
+- Product research, planning, information architecture and technical requirements.
+- Cross-platform React Native / Expo mobile app, React administration console, and web presence.
+- TypeScript/Deno services, PostgreSQL/Supabase backend and controlled data access.
+- Compatibility and discovery flows, private communication, consent, moderation and lifecycle safeguards.
+- Delivery, automated tests, failure-oriented QA, and development deployment.
 
-**Verified boundary:** Development tests and selected live development-environment QA were performed. No claim of millions of production messages, production-scale traffic, general-purpose AI voice/chat agents, or full public launch.
+The production repository belongs to the organization. [Read the sanitized technical case study](BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability).
 
-**Public artifact:** [Standalone landing-page prototype](https://github.com/sunnykumar-dev-105/wovo-love-landing), **not** the private mobile/backend repository.
+### Healthcare operations integration — eClinicalWorks
 
-[Read messaging architecture and reliability case notes](./BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability)
+**Role:** Full Stack AI Engineer. Personally implemented patient search and encounter history; contributed to integration reliability and the wider team's workflow design.
+**Status:** Read APIs historically deployed and live-validated. Current active hosting is not confirmed.
 
-## eClinicalWorks — healthcare API integration and reliability
+- Strict patient identity matching, ambiguity handling and incomplete-result detection.
+- Session-aware integration, native request-contract diagnosis, pagination, normalization and recovery.
+- Safety investigation of appointment writes; broader patient creation, scheduling and telephone workflows belong to the team scope.
 
-**Status:** Professional work; the patient-search and encounter-history read APIs were implemented, deployed, and validated. Source and patient data remain private.
+[Read the sanitized integration case study](BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis).
 
-**My direct engineering work**
-- Investigated authorized EHR application behavior and defined caller-facing Python/FastAPI interfaces for patient search and encounter retrieval.
-- Built authenticated, browser/session-aware integrations and controlled request transport, response normalization, XML/JSON parsing, pagination, and filtering.
-- Fixed a phone-search request-contract mismatch and added strict matching and fail-closed handling so incomplete data cannot masquerade as a confirmed `not_found`.
-- Improved session lifecycle, concurrency control, recovery behavior, privacy-safe diagnosis, and Docker/Coolify deployments on Linux infrastructure.
-- Implemented substantial automated regression suites and operational smoke checks.
+## Public personal projects
 
-**Recorded checkpoints:** Patient Search: **3,133 passing tests**, about **92.03%** coverage. Encounter History: **3,004 passing tests**, about **92.08%** coverage. These are separate historical suite results with potentially shared tests, not a combined unique-test count.
+| Project | Focus | Evidence |
+| :--- | :--- | :--- |
+| **ONE SKY** | Climate communication and interactive decision literacy; three linked browser modules | [Live](https://sunnykumar-dev-105.github.io/one-sky/) · [Source](https://github.com/sunnykumar-dev-105/one-sky) |
+| **Jigyasa** | Multilingual learning, OCR, structured AI explanations, practice and notes for school students | [Live](https://jigyasa.skapps105.workers.dev/) · [Source](https://github.com/sunnykumar-dev-105/jigyasa) |
+| **FHAIDA CRM** | Real-estate lead, property, contact and task management; Flutter/Firebase and OCR | [Historical source](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · [Demo video](https://www.youtube.com/watch?v=o9TSi1aqADM) |
 
-**Scope boundary:** The broader team platform also involved write-side EHR workflows; I do not claim sole implementation ownership of every patient-creation, appointment, or telephone-encounter endpoint.
+ONE SKY and Jigyasa are designed for direct browser access. FHAIDA is a historical prototype rather than a hosted commercial SaaS service.
 
-[Read API integration case notes](./BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis)
+## Sustainability research and national innovation
 
-## FHAIDA CRM — 2025
+| Project | Contribution and status |
+| :--- | :--- |
+| **HARIT PARISAR · SIH 2023** | National winning team, SIH1372. Researched the problem and solution, prepared the qualification presentation, planned product use cases and contributed primarily to mobile development. [Historical source artifacts](https://github.com/sunnykumar-dev-105/ESG) |
+| **India Post digital BRSR · SIH 2024** | National winning team, SIH1754. Problem research, solution design, qualification presentation and contributions to the mobile application and AI chatbot. [Historical web/mobile prototypes](https://github.com/sunnykumar-dev-105/mobile_computing) |
+| **IITF Campus** | Follow-on sustainability decision-support research and software in development; not a verified deployed system. |
+| **Post4Planet** | Follow-on postal sustainability and reporting project in development; not a verified deployed system. |
 
-**Status:** Historical real-estate operations / CRM prototype, implemented with Flutter. **Separate from any subsequent financial-assurance experiments.**
+**Peer-reviewed conference publication:** [From Theory to Action: The Role of an ESG-focused App in Transforming Sustainability Education and Practices](https://doi.org/10.1109/ICCCNT61001.2024.10725998), IEEE ICCCNT 2024. Co-authored; contributed to ESG research and theoretical framing, with ground-level work performed by teammates.
 
-- Lead management and pipeline/status tracking.
-- Property listings and property management flows.
-- Customer contacts, task follow-ups, and business-card capture to reduce manual entry.
-- Practical operations-first design for organizing small-team real-estate workflows.
+## Earlier engineering experience
 
-**Public reference:** [FHAIDA CRM](https://github.com/sunny1921/FHaiDA_CRM). Historical source and documentation are not represented as a current hosted commercial SaaS product.
+- **Sambin Technologies Pvt. Ltd.** — Flutter/Firebase point-of-sale workflows for checkout, inventory, customer records, payment-related operations, receipts and reporting.
+- **Catoff** — contributed to frontend, backend and API functionality for a peer-to-peer challenge product.
 
-## Earlier experience and independent work
+## Engineering method
 
-**Point of sale — Flutter / Firebase:** Worked on checkout, inventory, payment-adjacent workflows, printing, and operational reporting at Sambin Technologies.
+1. Investigate the business and technical problem, including constraints and failure modes.
+2. Define use cases, data contracts, acceptance criteria and ethical boundaries.
+3. Implement the product across the appropriate layers of the stack.
+4. Verify behavior under ordinary, negative, concurrent and recovery scenarios.
+5. Document what was achieved, what is still pending and what can actually be measured.
 
-**Catoff:** Contributed to frontend and backend functionality for a peer-to-peer challenge platform.
-
-**Sustainability and ESG/BRSR research:** Built or explored Flutter-led environmental-resource monitoring, structured reporting, and education experiences. [ESG app](https://github.com/sunny1921/esg-app) · [BRSR/mobile project collection](https://github.com/sunny1921/mobile_computing).
-
-**SKY ONE:** Developed an environmental-awareness learning game. Its source and playable build are **not yet published** under this GitHub account.
-
-**Publication:** [*From Theory to Action: ESG App for Sustainable Education*, IEEE ICCCNT 2024](https://doi.org/10.1109/ICCCNT61001.2024.10725998).
-
-**Recognition:** Smart India Hackathon National Winner (2023, 2024); Cisco ThinkQBator Top-10 finalist.
-
----
-
-### How I approach engineering
-
-1. **Investigate** the business behavior, upstream contracts, and real-world constraints.
-2. **Specify** data boundaries, error semantics, concurrency invariants, and acceptance criteria.
-3. **Build** the simplest architecture that meets the required correctness and operational needs.
-4. **Test** negative paths, retries, races, partial results, authorization, and recoverability.
-5. **Operate and improve** using reproducible diagnostics, health checks, and regression evidence.
-
-For engineering enquiries: **[sunny.builds.dev@gmail.com](mailto:sunny.builds.dev@gmail.com)**.
+Private company source, internal infrastructure and sensitive records are not included. Historical code archives have not been certified as production-ready. 
