@@ -1,67 +1,65 @@
-# Project portfolio
+# Case studies
 
-[Profile](README.md) · [Technical case studies](BACKEND_ENGINEERING.md) · [Publication](https://doi.org/10.1109/ICCCNT61001.2024.10725998)
+[Portfolio](https://sunnykumar-dev-105.github.io/) · [Profile](README.md) · [Engineering details](BACKEND_ENGINEERING.md)
 
-My work starts with a real problem, then connects requirements, product design, architecture, implementation and evaluation. This index distinguishes personal public projects, team research and confidential employer work.
+## Sustainability
 
-## Professional product and systems engineering
+### IITF Campus
 
-### WOVO LOVE — relationship technology
+**Decision.** How should an institution choose upgrades when the operating hours behind a savings estimate are uncertain?
 
-**Role:** Full Stack AI Engineer; end-to-end product and engineering ownership within a company-associated project.
-**Status:** Advanced pre-release development and internal DEV testing. A public production launch is not claimed.
+I extended the SIH1372 campus work into a planning system. Staff capture a bill, review extracted fields and ask a second person to verify them. The planner checks budgets, staff constraints and minimum services. Approved actions become projects with follow-up evidence.
 
-- Product research, planning, information architecture and technical requirements.
-- Cross-platform React Native / Expo mobile app, React administration console, and web presence.
-- TypeScript/Deno services, PostgreSQL/Supabase backend and controlled data access.
-- Compatibility and discovery flows, private communication, consent, moderation and lifecycle safeguards.
-- Delivery, automated tests, failure-oriented QA, and development deployment.
+The 13-case fan analysis asks whether an individual proposal qualifies. A separate portfolio study asks which combination is best. Under a ₹2 lakh cap and a four-job limit, optimization beat a shortest-payback ranking by ₹80,909 in modelled net present value. At ₹1,66,800 the two methods agreed. The second result tells a manager when the extra optimization actually changes the decision.
 
-The production repository belongs to the organization. [Read the sanitized technical case study](BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability).
+[Change the assumptions](https://sunnykumar-dev-105.github.io/#iitf) · [Source and interfaces](https://github.com/sunnykumar-dev-105/iitf-campus) · [Data and methods](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md)
 
-### Healthcare operations integration — eClinicalWorks
+### Post4Planet
 
-**Role:** Full Stack AI Engineer. Personally implemented patient search and encounter history; contributed to integration reliability and the wider team's workflow design.
-**Status:** Read APIs historically deployed and live-validated. Current active hosting is not confirmed.
+**Decision.** Which postal improvements can be funded while maintaining rural access?
 
-- Strict patient identity matching, ambiguity handling and incomplete-result detection.
-- Session-aware integration, native request-contract diagnosis, pagination, normalization and recovery.
-- Safety investigation of appointment writes; broader patient creation, scheduling and telephone workflows belong to the team scope.
+I adapted the campus planning core for a hierarchy of postal offices. The design compares peers, tracks missing evidence in BRSR reporting and protects service availability, on-time delivery and accessibility. The original SIH1754 team work included the app and AI chatbot. The research extension tests an explicit service constraint.
 
-[Read the sanitized integration case study](BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis).
+In the fictional five-office scenario, a financial-only plan leaves three service gaps. Maintaining service needs at least ₹1,85,000 and 44 staff hours. A lower budget requires a conversation about feasibility before ranking the projects.
 
-## Public personal projects
+[Try the budget](https://sunnykumar-dev-105.github.io/#post) · [Source and interfaces](https://github.com/sunnykumar-dev-105/post4planet) · [Scenario inputs](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/scenario.json)
 
-| Project | Focus | Evidence |
-| :--- | :--- | :--- |
-| **ONE SKY** | Climate communication and interactive decision literacy; three linked browser modules | [Live](https://sunnykumar-dev-105.github.io/one-sky/) · [Source](https://github.com/sunnykumar-dev-105/one-sky) |
-| **Jigyasa** | Multilingual learning, OCR, structured AI explanations, practice and notes for school students | [Live](https://jigyasa.skapps105.workers.dev/) · [Source](https://github.com/sunnykumar-dev-105/jigyasa) |
-| **FHAIDA CRM** | Real-estate lead, property, contact and task management; Flutter/Firebase and OCR | [Historical source](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · [Demo video](https://www.youtube.com/watch?v=o9TSi1aqADM) |
+### One Sky
 
-ONE SKY and Jigyasa are designed for direct browser access. FHAIDA is a historical prototype rather than a hosted commercial SaaS service.
+**Design question.** How can a person move from a local climate record to reasoning about a system?
 
-## Sustainability research and national innovation
+I designed three linked experiences. Witness grounds a scenario in a place and year. Your World lets someone change the electricity behind an EV and see the trade-off. Sealing saves the patch and hands its ID to Commons, where other worlds make the shared setting visible. The research question is whether visitors can apply that reasoning to another decision without a hint.
 
-| Project | Contribution and status |
-| :--- | :--- |
-| **HARIT PARISAR · SIH 2023** | National winning team, SIH1372. Researched the problem and solution, prepared the qualification presentation, planned product use cases and contributed primarily to mobile development. [Historical source artifacts](https://github.com/sunnykumar-dev-105/ESG) |
-| **India Post digital BRSR · SIH 2024** | National winning team, SIH1754. Problem research, solution design, qualification presentation and contributions to the mobile application and AI chatbot. [Historical web/mobile prototypes](https://github.com/sunnykumar-dev-105/mobile_computing) |
-| **IITF Campus** | Follow-on sustainability decision-support research and software in development; not a verified deployed system. |
-| **Post4Planet** | Follow-on postal sustainability and reporting project in development; not a verified deployed system. |
+[Five-screen tour](https://github.com/sunnykumar-dev-105/one-sky) · [Live project](https://sunnykumar-dev-105.github.io/one-sky/) · [Data flow](https://github.com/sunnykumar-dev-105/one-sky/blob/main/docs/architecture.md)
 
-**Peer-reviewed conference publication:** [From Theory to Action: The Role of an ESG-focused App in Transforming Sustainability Education and Practices](https://doi.org/10.1109/ICCCNT61001.2024.10725998), IEEE ICCCNT 2024. Co-authored; contributed to ESG research and theoretical framing, with ground-level work performed by teammates.
+## Education
+
+### Jigyasa
+
+**Research question.** Can a student transfer a science concept independently while learning to express it in English?
+
+I designed a study workflow for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The lesson presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
+
+Two concept checks and two English checks each admit three ordinary responses. I checked all 81 combinations for each of three presentation preferences. The next experiment would hold study time constant and measure an unfamiliar problem and an unaided English explanation separately.
+
+[Explore the lesson](https://sunnykumar-dev-105.github.io/#jigyasa) · [Reproduce the audit](https://github.com/sunnykumar-dev-105/jigyasa/blob/main/docs/route-audit.mjs) · [Learning app](https://jigyasa.skapps105.workers.dev/)
+
+## WOVO Love
+
+I studied changing patterns in how people meet and the role of reciprocal interest in dating products. I translated that research into a completed three-part product for my employer.
+
+| Interface | Audience and purpose |
+|---|---|
+| Mobile app | Members explore introductions and choose together whether to continue |
+| Staff console | Staff handle moderation and safety reviews |
+| Public website | Visitors learn how the experience works and find support |
+
+## Healthcare automation
+
+I planned how an appointment request could move from intake to patient identification, visit review, booking or changes, and confirmation. My two delivered services covered patient search and encounter history. Scheduling and communication were part of the wider automation plan.
 
 ## Earlier engineering experience
 
-- **Sambin Technologies Pvt. Ltd.** — Flutter/Firebase point-of-sale workflows for checkout, inventory, customer records, payment-related operations, receipts and reporting.
-- **Catoff** — contributed to frontend, backend and API functionality for a peer-to-peer challenge product.
-
-## Engineering method
-
-1. Investigate the business and technical problem, including constraints and failure modes.
-2. Define use cases, data contracts, acceptance criteria and ethical boundaries.
-3. Implement the product across the appropriate layers of the stack.
-4. Verify behavior under ordinary, negative, concurrent and recovery scenarios.
-5. Document what was achieved, what is still pending and what can actually be measured.
-
-Private company source, internal infrastructure and sensitive records are not included. Historical code archives have not been certified as production-ready. 
+- **Sambin Technologies** · Point-of-sale workflows spanning inventory, customer records, checkout and receipts in Flutter and Firebase.
+- **Catoff** · Frontend, backend and API integration for a peer-to-peer challenge product.
+- [FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · Real-estate lead capture and follow-up. [Original product demonstration](https://www.youtube.com/watch?v=o9TSi1aqADM).

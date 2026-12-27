@@ -1,83 +1,39 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
-    <img src="./assets/profile-hero-light.svg" alt="Engineering that solves — research, systems and product" width="100%">
-  </picture>
+[![Sunny Kumar · Full Stack AI Engineer · Software engineering and applied research](assets/portfolio.png)](https://sunnykumar-dev-105.github.io/)
 
-  # Sunny Kumar
+[**Interactive portfolio**](https://sunnykumar-dev-105.github.io/) · [Project studies](PROJECTS.md) · [Backend decisions](BACKEND_ENGINEERING.md) · [IEEE paper](https://doi.org/10.1109/ICCCNT61001.2024.10725998) · [LinkedIn](https://www.linkedin.com/in/sunny-kumar-b64900275) · [Email](mailto:sunny.builds.dev@gmail.com)
 
-  **Full Stack AI Engineer · Reliable Software Systems · Applied Sustainability Research**
+I’m Sunny. I work remotely as a **Full Stack AI Engineer** for a US healthcare group. I study where a workflow can lead someone to the wrong conclusion, then build and test the software around that decision.
 
-  I investigate complex real-world problems, turn them into well-defined product requirements, and engineer software that is useful, dependable, and verifiable.
+A clinic can mistake a partial search for a missing patient. A student can understand a circuit and still miss the question in English. Both problems shaped the way I design software.
 
-  [LinkedIn](https://www.linkedin.com/in/sunny-kumar-b64900275) · [Email](mailto:sunny.builds.dev@gmail.com) · [Project index](PROJECTS.md) · [Engineering case studies](BACKEND_ENGINEERING.md) · [IEEE publication](https://doi.org/10.1109/ICCCNT61001.2024.10725998)
+## Sustainability · Which projects deserve funding?
 
-</div>
+| [IITF Campus](https://github.com/sunnykumar-dev-105/iitf-campus) | [Post4Planet](https://github.com/sunnykumar-dev-105/post4planet) |
+|---|---|
+| [![Campus decision planning](https://raw.githubusercontent.com/sunnykumar-dev-105/iitf-campus/main/docs/screenshots/01-command-centre.png)](https://sunnykumar-dev-105.github.io/#iitf) | [![Postal network planning](https://raw.githubusercontent.com/sunnykumar-dev-105/post4planet/main/docs/screenshots/01-network-command-centre.png)](https://sunnykumar-dev-105.github.io/#post) |
+| I recomputed **13 public audit proposals**. Six qualified for a seven-year payback. Lower projected benefits by 25% and four qualify. | I adapted the campus planner to protect rural service. Of **307 affordable plans**, 61 met every service minimum in a fictional five-office network. |
+| [Change the savings estimate](https://sunnykumar-dev-105.github.io/#iitf) · [Reproduce the analysis](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md) | [Change the budget](https://sunnykumar-dev-105.github.io/#post) · [Inspect the model](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/study.py) |
 
-## Professional engineering
+These web and mobile projects extend two team entries that won **Smart India Hackathon in 2023 and 2024**. I researched both briefs, developed the solutions and qualification presentations, and mapped use cases. My implementation work focused on the campus app in 2023 and the postal app and AI chatbot in 2024. The extensions share a planning core. Their results are computational.
 
-I work remotely with a US healthcare organization as a **Full Stack AI Engineer**, designing and building systems across APIs, mobile applications, cloud infrastructure, data integrity, and workflow automation.
+**IEEE ICCCNT 2024** · I co-authored [From Theory to Action: The Role of an ESG-focused App in Transforming Sustainability Education and Practices](https://doi.org/10.1109/ICCCNT61001.2024.10725998). I worked on the ESG research and theoretical framing. Teammates conducted the fieldwork.
 
-| WOVO LOVE | Healthcare EHR integration |
-| :--- | :--- |
-| **Trust-first relationship technology** | **Reliable patient and encounter APIs** |
-| End-to-end product and engineering ownership spanning mobile, backend, administration and website. | Designed and implemented patient search and encounter-history services, including strict matching, pagination, authenticated integrations and recovery. |
-| React Native · Expo · TypeScript · PostgreSQL · Supabase | Python · FastAPI · HTTPX · Playwright · Docker |
-| Company-associated product in advanced pre-release development; source private. | Historically deployed and live-validated read APIs; employer source private. |
-| [Case study](BACKEND_ENGINEERING.md#wovo-love--messaging-and-reliability) | [Case study](BACKEND_ENGINEERING.md#eclinicalworks--reliable-ehr-apis) |
+## Climate and education · How do people learn from a choice?
 
-## Selected public projects
+| [One Sky · Try the climate experience](https://sunnykumar-dev-105.github.io/one-sky/) | [Jigyasa · Try a lesson](https://jigyasa.skapps105.workers.dev/) |
+|---|---|
+| [![One Sky visual builder showing the EV and coal-grid interaction](https://raw.githubusercontent.com/sunnykumar-dev-105/one-sky/main/docs/tour/builder.webp)](https://github.com/sunnykumar-dev-105/one-sky) | [![Jigyasa checks circuit reasoning with language support](https://raw.githubusercontent.com/sunnykumar-dev-105/jigyasa/main/docs/tour/check.webp)](https://github.com/sunnykumar-dev-105/jigyasa) |
+| Start with a city and a year. Change the grid behind an EV, save the world, then compare it with other people’s choices. I connected climate data, a browser simulation and persistent shared worlds. | Start with a printed question. Check the concept and the wording separately. Work through an example, practise in English and save notes. I built the lesson workflow and checked all **243 response and format combinations**. |
+| [View the walkthrough](https://github.com/sunnykumar-dev-105/one-sky) · [Save logic](https://github.com/sunnykumar-dev-105/one-sky/blob/main/docs/architecture.md) | [View the walkthrough](https://github.com/sunnykumar-dev-105/jigyasa) · [Run the routing audit](https://github.com/sunnykumar-dev-105/jigyasa/blob/main/docs/route-audit.mjs) |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sunnykumar-dev-105/one-sky"><img src="https://raw.githubusercontent.com/sunnykumar-dev-105/one-sky/main/assets/1.png" alt="Original One Sky climate-learning artwork" width="100%"></a>
-<h3>ONE SKY · Climate and decision literacy</h3>
-<p>Three connected web experiences: place-based climate history, personal environmental decisions, and a shared digital world.</p>
-<p><strong><a href="https://sunnykumar-dev-105.github.io/one-sky/">Live experience</a></strong> · <a href="https://github.com/sunnykumar-dev-105/one-sky">Source and architecture</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/sunnykumar-dev-105/jigyasa"><img src="https://raw.githubusercontent.com/sunnykumar-dev-105/jigyasa/main/public/logo.svg" alt="Jigyasa project logo" width="34%"></a>
-<h3>Jigyasa · Multilingual learning</h3>
-<p>A study companion designed to reduce language barriers in school learning, with OCR, adaptive explanations, interactive practice, and revision notes.</p>
-<p><strong><a href="https://jigyasa.skapps105.workers.dev/">Live experience</a></strong> · <a href="https://github.com/sunnykumar-dev-105/jigyasa">Source</a></p>
-</td>
-</tr>
-</table>
+## Healthcare and relationship technology
 
-**Additional engineering:** [FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) — Flutter/Firebase real-estate workflow prototype · [BRSR and ESG prototypes](https://github.com/sunnykumar-dev-105/mobile_computing) — historical web and mobile sustainability engineering.
+**Healthcare automation** · I planned the patient-access workflow for a US healthcare group, from an incoming appointment request through confirmation. I delivered two services for the wider team, **Patient Search** and **Encounter History**.
 
-## Research & innovation
+**WOVO Love** · I researched how people move from an introduction to a mutual decision. I completed the **mobile application** for members, the **staff console** for moderation and the **public website** for product guidance and support.
 
-My applied research focuses on making sustainability decisions and learning more accessible, evidence-based and actionable. I am especially interested in decision support, human-centered AI, reliable information systems, and evaluation of environmental interventions.
+## Earlier work
 
-| Recognition | Research and engineering contribution |
-| :--- | :--- |
-| **Smart India Hackathon 2023 — National winning team** | ESG-focused campus solution (SIH1372). Problem research, solution formulation, qualification presentation, use-case design and mobile application development. |
-| **Smart India Hackathon 2024 — National winning team** | Digital BRSR solution for India Post (SIH1754). Problem research, solution design, qualification presentation, AI chatbot and application contributions. |
-| **IEEE ICCCNT 2024 — Co-author** | [From Theory to Action: The Role of an ESG-focused App in Transforming Sustainability Education and Practices](https://doi.org/10.1109/ICCCNT61001.2024.10725998). Contributed to the research and theoretical framing; fieldwork was performed by teammates. |
-| **Cisco thingQbator — Top-10 finalist** | Real-estate CRM innovation prototype. |
+[FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · Cisco thingQbator finalist, Flutter/Firebase lead capture and follow-up. [Earlier ESG work](https://github.com/sunnykumar-dev-105/ESG) · [BRSR prototypes](https://github.com/sunnykumar-dev-105/mobile_computing)
 
-**Research in development:** IITF Campus and Post4Planet are follow-on projects inspired by the original hackathon work. New builds and validation will be published as they become available; they are not represented as finished deployments.
-
-## Technical capabilities
-
-| Discipline | Tools & methods |
-| :--- | :--- |
-| Backend and AI-enabled workflows | Python, FastAPI, TypeScript, Deno, REST, HTTPX, structured AI integration |
-| Product engineering | React, React Native, Expo, Flutter, JavaScript, HTML/CSS |
-| Data and authorization | PostgreSQL, SQL, Supabase, Firebase, RLS, transactions, idempotency |
-| Reliability and delivery | Git, Docker, Linux, Coolify, Cloudflare Workers, Playwright, regression testing |
-| Research and problem solving | Literature-informed problem framing, requirements analysis, use-case design, evidence-based validation |
-
-**Education:** B.Tech in Computer Science & Engineering, Rajiv Gandhi Institute of Petroleum Technology (2025).
-
----
-
-<div align="center">
-<strong>Engineering for meaningful, measurable problems.</strong><br>
-<a href="PROJECTS.md">Explore the project portfolio</a> · <a href="BACKEND_ENGINEERING.md">Read the engineering decisions</a> · <a href="mailto:sunny.builds.dev@gmail.com">Get in touch</a>
-</div>
-
-<sub>Public projects, historical prototypes and confidential employer work are clearly distinguished. Private company source, user records and patient data are not published here. Proposed impact is not presented as measured impact.</sub>
+**Education** · B.Tech in Computer Science & Engineering
