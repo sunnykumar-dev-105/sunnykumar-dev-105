@@ -12,7 +12,7 @@ I extended the SIH1372 campus work into a planning system. Staff capture a bill,
 
 The 13-case fan analysis asks whether an individual proposal qualifies. A separate portfolio study asks which combination is best. Under a ₹2 lakh cap and a four-job limit, optimization beat a shortest-payback ranking by ₹80,909 in modelled net present value. At ₹1,66,800 the two methods agreed. The second result tells a manager when the extra optimization actually changes the decision.
 
-[Change the assumptions](https://sunnykumar-dev-105.github.io/#iitf) · [Source and interfaces](https://github.com/sunnykumar-dev-105/iitf-campus) · [Data and methods](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md)
+[Project website](https://iitf-campus.pages.dev/) · [Change the assumptions](https://sunnykumar-dev-105.github.io/#iitf) · [Source and interfaces](https://github.com/sunnykumar-dev-105/iitf-campus) · [Data and methods](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md)
 
 ### Post4Planet
 
@@ -22,7 +22,7 @@ I adapted the campus planning core for a hierarchy of postal offices. The design
 
 In the fictional five-office scenario, a financial-only plan leaves three service gaps. Maintaining service needs at least ₹1,85,000 and 44 staff hours. A lower budget requires a conversation about feasibility before ranking the projects.
 
-[Try the budget](https://sunnykumar-dev-105.github.io/#post) · [Source and interfaces](https://github.com/sunnykumar-dev-105/post4planet) · [Scenario inputs](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/scenario.json)
+[Project website](https://post4planet.pages.dev/) · [Try the budget](https://sunnykumar-dev-105.github.io/#post) · [Source and interfaces](https://github.com/sunnykumar-dev-105/post4planet) · [Scenario inputs](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/scenario.json)
 
 ### One Sky
 
@@ -30,7 +30,7 @@ In the fictional five-office scenario, a financial-only plan leaves three servic
 
 I designed three linked experiences. Witness grounds a scenario in a place and year. Your World lets someone change the electricity behind an EV and see the trade-off. Sealing saves the patch and hands its ID to Commons, where other worlds make the shared setting visible. The research question is whether visitors can apply that reasoning to another decision without a hint.
 
-[Five-screen tour](https://github.com/sunnykumar-dev-105/one-sky) · [Live project](https://sunnykumar-dev-105.github.io/one-sky/) · [Data flow](https://github.com/sunnykumar-dev-105/one-sky/blob/main/docs/architecture.md)
+[Seven-screen tour](https://github.com/sunnykumar-dev-105/one-sky) · [Live project](https://sunnykumar-dev-105.github.io/one-sky/) · [Data flow](https://github.com/sunnykumar-dev-105/one-sky/blob/main/docs/architecture.md)
 
 ## Education
 
@@ -57,6 +57,8 @@ I studied changing patterns in how people meet and the role of reciprocal intere
 ## Healthcare automation
 
 I planned how an appointment request could move from intake to patient identification, visit review, booking or changes, and confirmation. My two delivered services covered patient search and encounter history. Scheduling and communication were part of the wider automation plan.
+
+[Explore the illustrative workflow](https://sunnykumar-dev-105.github.io/#ecw) · [Explore WOVO Love](https://sunnykumar-dev-105.github.io/#wovo)
 
 ## Earlier engineering experience
 
