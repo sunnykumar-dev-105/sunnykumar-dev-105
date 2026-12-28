@@ -2,16 +2,16 @@
 
 **Full Stack AI Engineer · Applied research** &nbsp; [Portfolio](https://sunnykumar-dev-105.github.io/) · [Case studies](PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/sunny-kumar105)
 
-I’m a full-stack engineer at Bellagio Executive Plaza. I took WOVO Love from research into how people meet to a mobile app, moderation console, website and shared backend. I also built clinical integrations for the group’s healthcare division. My independent research looks at which investments protect essential services and how students learn across languages.
+I’m a full-stack engineer at Bellagio Executive Plaza. I independently researched, designed and developed WOVO Love, a complete dating platform now in internal testing ahead of its intended commercial launch. For our healthcare division, I designed an automation strategy and delivered two clinical integration services. My applied research combines software engineering with evidence-aware sustainability decisions, climate literacy and personalized education.
 
 ## 01 &nbsp; Healthcare & dating
 
-| [WOVO Love](https://sunnykumar-dev-105.github.io/#wovo) | [eClinicalWorks](https://sunnykumar-dev-105.github.io/#ecw) |
+| [WOVO Love](https://sunnykumar-dev-105.github.io/#wovo) | Healthcare integration |
 |---|---|
-| [![WOVO Love website](https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105.github.io/main/assets/wovo-web.webp)](https://sunnykumar-dev-105.github.io/#wovo) | [![Illustrative patient access workflow](assets/care-intake.png)](https://sunnykumar-dev-105.github.io/#ecw) |
-| **Six months · WOVO Love**. I studied how swipe feeds changed introductions. Members try an activity together, then each decides whether to open a conversation. | **Two months · Laser Vascular Center**. I mapped booking and appointment changes, including the point where an uncertain patient match needs staff review. |
-| I built the React Native app, React staff tools and public site. The TypeScript backend checks permission again on send, even after a phone reconnects. | I delivered two Python and FastAPI services. Patient Search distinguishes an incomplete lookup from an empty result. Encounter History combines pages of visits for staff review. |
-| [App, console and website](https://sunnykumar-dev-105.github.io/#wovo) · [Product research](PROJECTS.md#wovo-love) | [Try four lookup outcomes](https://sunnykumar-dev-105.github.io/#ecw) · [Workflow notes](PROJECTS.md#healthcare-automation) |
+| [![WOVO Love website](https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105.github.io/main/assets/wovo-web.webp)](https://sunnykumar-dev-105.github.io/#wovo) | US healthcare division · professional engineering |
+| **WOVO Love · End-to-end product engineering.** I researched dating history, relationship formation and reciprocal interest, then designed a structured path from reflection to contextual introductions, shared activities and mutual consent. | **Laser Vascular Center · Healthcare automation.** Research, automation architecture and API engineering for the healthcare division of Bellagio Executive Plaza. |
+| I built the React Native app, React staff tools and public site. The TypeScript backend checks permission again on send, even after a phone reconnects. | Python and FastAPI integration services for eClinicalWorks. |
+| [App, console and website](https://sunnykumar-dev-105.github.io/#wovo) · [Product research](PROJECTS.md#wovo-love) | Company project; private implementation details are not published. |
 
 ## 02 &nbsp; Sustainability & ESG
 
@@ -20,11 +20,11 @@ I redeveloped two earlier team briefs independently with AI assistance in Decemb
 | [IITF Campus](https://iitf-campus.pages.dev/) | [Post4Planet](https://post4planet.pages.dev/) |
 |---|---|
 | [![Campus decision planning](https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105.github.io/main/assets/i-today.webp)](https://sunnykumar-dev-105.github.io/#iitf) | [![Postal network planning](https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105.github.io/main/assets/p-network.webp)](https://sunnykumar-dev-105.github.io/#post) |
-| I recomputed **13 public audit proposals**. Six qualified for a seven-year payback. Lower projected benefits by 25% and four qualify. | I adapted the campus planner to protect rural service. Of **307 affordable plans**, 61 met every service minimum in a fictional five-office network. |
+| **2023 SIH winning team project, extended in 2026.** I recomputed **13 public audit proposals**. Six qualified for a seven-year payback. Lower projected benefits by 25% and four qualify. | **2024 SIH winning team project, extended in 2026.** I adapted the campus planner to protect rural service. Of **307 affordable plans**, 61 met every service minimum in a fictional five-office network. |
 | [Change the savings estimate](https://sunnykumar-dev-105.github.io/#iitf) · [Reproduce the analysis](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md) | [Change the budget](https://sunnykumar-dev-105.github.io/#post) · [Inspect the model](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/study.py) |
 | [Web app](https://iitf-campus.pages.dev/app/) · [Mobile](https://iitf-campus.pages.dev/mobile/) · [GitHub](https://github.com/sunnykumar-dev-105/iitf-campus/tree/dev/0.3) · [Paper](https://sunnykumar-dev-105.github.io/documents/IITF_Campus_Research_Working_Paper.pdf) | [Web app](https://post4planet.pages.dev/app/) · [Mobile](https://post4planet.pages.dev/mobile/) · [GitHub](https://github.com/sunnykumar-dev-105/post4planet/tree/dev/0.3) · [Paper](https://sunnykumar-dev-105.github.io/documents/Post4Planet_Research_Working_Paper.pdf) |
 
-[**One Sky**](https://sunnykumar-dev-105.github.io/one-sky/) · I built three connected experiences for climate learning. Start with a familiar place, change the power source behind an electric vehicle and compare a saved world with others. [Explore the code](https://github.com/sunnykumar-dev-105/one-sky)
+[**One Sky**](https://sunnykumar-dev-105.github.io/one-sky/) · I built three connected experiences: a personal climate witness, a world-building simulation spanning everyday practices and a shared commons. Visitors discover trade-offs and unintended consequences of apparently sustainable choices. [Explore the code](https://github.com/sunnykumar-dev-105/one-sky)
 
 | Witness | Your World | Commons |
 |---|---|---|
@@ -40,7 +40,7 @@ The awards recognize the original team entries. The December 2026 research exten
 
 ## 03 &nbsp; Education
 
-[**Jigyasa**](https://jigyasa.skapps105.workers.dev/) · A student can understand a circuit and still miss the question in English. I mentored the student developer of this multilingual learning app. It checks scientific reasoning and English comprehension separately.
+[**Jigyasa**](https://jigyasa.skapps105.workers.dev/) · I mentored the student developer of a cross-subject multilingual learning platform for grades 6–12. It diagnoses subject knowledge and language comprehension, then adapts explanations, examples, practice and revision to the learner’s needs so that language acquisition does not become a barrier to learning.
 
 | Bring a textbook or photo | Check the concept | Explore an electric field |
 |---|---|---|

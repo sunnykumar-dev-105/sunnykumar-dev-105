@@ -4,7 +4,7 @@
 
 ## WOVO Love
 
-I studied changing patterns in how people meet and the role of reciprocal interest in dating products. Over six months at Bellagio Executive Plaza, I designed and built all three interfaces and their shared backend. A shared activity gives members a reason to respond before they decide whether to start a private conversation.
+At Bellagio Executive Plaza, I independently researched, designed and developed the complete dating platform, including its mobile app, administrative console, public website, shared backend and database. I investigated dating history, relationship formation, behavioral psychology and reciprocal interest. That research informed a connection journey from private self-understanding to contextual introductions, shared activities and mutually authorized communication. The product is in internal testing ahead of its intended commercial launch.
 
 | Interface | Audience and purpose |
 |---|---|
@@ -16,14 +16,7 @@ A hard case is a message sent from a phone that has been offline while the recip
 
 ## Healthcare automation
 
-For Laser Vascular Center, the healthcare division of Bellagio Executive Plaza, I spent two months mapping clinical workflows and building eClinicalWorks integrations.
-
-When a caller wants to change an appointment, the system needs to establish both the patient and the visit. I delivered two Python and FastAPI services.
-
-- **Patient Search** separates a confirmed match from an ambiguous, empty or interrupted lookup. An expired session should never turn a partial result into a reason to register someone again.
-- **Encounter History** collects pages of visits and normalizes their statuses for review. Booking, rescheduling, cancellation and communication were part of the wider plan.
-
-[Explore the illustrative workflow](https://sunnykumar-dev-105.github.io/#ecw)
+At Laser Vascular Center, the healthcare division of Bellagio Executive Plaza, I investigated operational requirements, designed a healthcare automation architecture and delivered eClinicalWorks integration services using Python and FastAPI. This was professional company work; implementation details and clinical interfaces are not published here.
 
 ## Sustainability
 
@@ -35,7 +28,7 @@ The installable React and TypeScript app uses Supabase Auth, PostgreSQL row-leve
 
 **Decision.** How should an institution choose upgrades when the operating hours behind a savings estimate are uncertain?
 
-I extended the SIH1372 campus work into a planning system. Staff capture a bill, review extracted fields and ask a second person to verify them. The planner checks budgets, staff constraints and minimum services. Approved actions become projects with follow-up evidence.
+I extended our SIH1372 Smart India Hackathon 2023 winning team project into an evidence-aware planning system. Staff capture a bill, review extracted fields and ask a second person to verify them. The planner checks budgets, staff constraints and minimum services. Approved actions become projects with follow-up evidence.
 
 The 13-case fan analysis asks whether an individual proposal qualifies. A separate portfolio study asks which combination is best. Under a ₹2 lakh cap and a four-job limit, optimization beat a shortest-payback ranking by ₹80,909 in modelled net present value. At ₹1,66,800 the two methods agreed. The second result tells a manager when the extra optimization actually changes the decision.
 
@@ -51,7 +44,7 @@ The campus Research Lab reproduced 684 of 684 reference cells and matched 120 of
 
 **Decision.** Which postal improvements can be funded while maintaining rural access?
 
-I adapted the campus planning core for a hierarchy of postal offices. The design compares peers, tracks missing evidence in BRSR reporting and protects service availability, on-time delivery and accessibility. The original SIH1754 team work included the app and AI chatbot. The research extension tests an explicit service constraint.
+I adapted the campus planning core for a hierarchy of postal offices. The design compares peers, tracks missing evidence in BRSR reporting and protects service availability, on-time delivery and accessibility. Our original SIH1754 Smart India Hackathon 2024 winning team project included the app and AI chatbot. The research extension tests an explicit service constraint.
 
 In the fictional five-office scenario, a financial-only plan leaves three service gaps. Maintaining service needs at least ₹1,85,000 and 44 staff hours. A lower budget requires a conversation about feasibility before ranking the projects.
 
@@ -67,7 +60,7 @@ In the Android emulator, on-device OCR extracted volume, odometer and date from 
 
 **Design question.** How can a person move from a local climate record to reasoning about a system?
 
-I designed three linked experiences. Witness grounds a scenario in a place and year. Your World lets someone change the electricity behind an EV and see the trade-off. Sealing saves the patch and hands its ID to Commons, where other worlds make the shared setting visible. The research question is whether visitors can apply that reasoning to another decision without a hint.
+I designed three linked experiences. Witness grounds a scenario in a place and year. Your World lets visitors build a climate-responsive environment across energy, transport, food, land, housing, waste and daily habits. Feedback reveals interactions and unintended consequences of apparently sustainable choices; changing electricity supply behind an EV is one example. Sealing saves the patch and hands its ID to Commons, where other worlds make the shared setting visible. The research question is whether visitors can apply that reasoning to another decision without a hint.
 
 [Seven-screen tour](https://github.com/sunnykumar-dev-105/one-sky) · [Live project](https://sunnykumar-dev-105.github.io/one-sky/) · [Data flow](https://github.com/sunnykumar-dev-105/one-sky/blob/main/docs/architecture.md)
 
@@ -75,9 +68,9 @@ I designed three linked experiences. Witness grounds a scenario in a place and y
 
 ### Jigyasa
 
-**Research question.** Can a student transfer a science concept independently while learning to express it in English?
+**Research question.** Can a student transfer a subject concept independently while learning to express it in English?
 
-I mentored the student who built this study tool for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The lesson presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
+I mentored the student who built this cross-subject adaptive learning tool for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The diagnosis guides a personalized learning path that presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
 
 Two concept checks and two English checks each admit three ordinary responses. The routing audit checks all 81 combinations for each of three presentation preferences. The next experiment would hold study time constant and measure an unfamiliar problem and an unaided English explanation separately.
 
