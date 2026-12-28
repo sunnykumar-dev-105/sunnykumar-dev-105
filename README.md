@@ -10,7 +10,7 @@ I’m a full-stack engineer at Bellagio Executive Plaza. I independently researc
 |---|---|
 | [![WOVO Love website](https://raw.githubusercontent.com/sunnykumar-dev-105/sunnykumar-dev-105.github.io/main/assets/wovo-web.webp)](https://sunnykumar-dev-105.github.io/#wovo) | US healthcare division · professional engineering |
 | **WOVO Love · End-to-end product engineering.** I researched dating history, relationship formation and reciprocal interest, then designed a structured path from reflection to contextual introductions, shared activities and mutual consent. | **Laser Vascular Center · Healthcare automation.** Research, automation architecture and API engineering for the healthcare division of Bellagio Executive Plaza. |
-| I built the React Native app, React staff tools and public site. The TypeScript backend checks permission again on send, even after a phone reconnects. | Python and FastAPI integration services for eClinicalWorks. |
+| I built the React Native app, React admin console tools and public site. The TypeScript backend checks permission again on send, even after a phone reconnects. | Python and FastAPI integration services for eClinicalWorks. |
 | [App, console and website](https://sunnykumar-dev-105.github.io/#wovo) · [Product research](PROJECTS.md#wovo-love) | Company project; private implementation details are not published. |
 
 ## 02 &nbsp; Sustainability & ESG
