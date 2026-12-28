@@ -1,8 +1,35 @@
 # Case studies
 
-[Portfolio](https://sunnykumar-dev-105.github.io/) · [Profile](README.md) · [Engineering details](BACKEND_ENGINEERING.md)
+[Portfolio](https://sunnykumar-dev-105.github.io/) · [Profile](README.md)
+
+## WOVO Love
+
+I studied changing patterns in how people meet and the role of reciprocal interest in dating products. Over six months at Bellagio Executive Plaza, I designed and built all three interfaces and their shared backend. A shared activity gives members a reason to respond before they decide whether to start a private conversation.
+
+| Interface | Audience and purpose |
+|---|---|
+| Mobile app | Members explore introductions and choose together whether to continue |
+| Staff console | Staff handle moderation and safety reviews |
+| Public website | Visitors learn how the experience works and find support |
+
+A hard case is a message sent from a phone that has been offline while the recipient ended the connection. The server checks current permission before accepting the send. A retry must also avoid creating a second copy. [Try both cases](https://sunnykumar-dev-105.github.io/#wovo).
+
+## Healthcare automation
+
+For Laser Vascular Center, the healthcare division of Bellagio Executive Plaza, I spent two months mapping clinical workflows and building eClinicalWorks integrations.
+
+When a caller wants to change an appointment, the system needs to establish both the patient and the visit. I delivered two Python and FastAPI services.
+
+- **Patient Search** separates a confirmed match from an ambiguous, empty or interrupted lookup. An expired session should never turn a partial result into a reason to register someone again.
+- **Encounter History** collects pages of visits and normalizes their statuses for review. Booking, rescheduling, cancellation and communication were part of the wider plan.
+
+[Explore the illustrative workflow](https://sunnykumar-dev-105.github.io/#ecw)
 
 ## Sustainability
+
+I independently redeveloped the two Smart India Hackathon briefs with AI assistance in December 2026. The 2023 and 2024 awards belong to the original team projects. Both new studies use computational models. Financial estimates describe scenarios, and the demos use fictional workspaces.
+
+The installable React and TypeScript app uses Supabase Auth, PostgreSQL row-level security and Storage. Flutter queues field reports offline and uses stable identifiers to prevent duplicate submissions on reconnect. Staff review OCR results before accepting evidence. The Django and OR-Tools editions provide the reference calculations.
 
 ### IITF Campus
 
@@ -11,6 +38,12 @@
 I extended the SIH1372 campus work into a planning system. Staff capture a bill, review extracted fields and ask a second person to verify them. The planner checks budgets, staff constraints and minimum services. Approved actions become projects with follow-up evidence.
 
 The 13-case fan analysis asks whether an individual proposal qualifies. A separate portfolio study asks which combination is best. Under a ₹2 lakh cap and a four-job limit, optimization beat a shortest-payback ranking by ₹80,909 in modelled net present value. At ₹1,66,800 the two methods agreed. The second result tells a manager when the extra optimization actually changes the decision.
+
+The campus Research Lab reproduced 684 of 684 reference cells and matched 120 of 120 planner cross-checks. These checks compare calculations on fixed inputs. Field savings would require measured consumption after implementation.
+
+**311 reported local passes** (109 backend, 146 web unit, 33 browser and 23 Flutter). [All 8 CI jobs passed](https://github.com/sunnykumar-dev-105/iitf-campus/actions/runs/52246083010) at `f9a850a`.
+
+[Web app](https://iitf-campus.pages.dev/app/) · [Mobile](https://iitf-campus.pages.dev/mobile/) · [GitHub](https://github.com/sunnykumar-dev-105/iitf-campus/tree/dev/0.3) · [Paper](https://sunnykumar-dev-105.github.io/documents/IITF_Campus_Research_Working_Paper.pdf) · [Android releases](https://github.com/sunnykumar-dev-105/iitf-campus/releases)
 
 [Project website](https://iitf-campus.pages.dev/) · [Change the assumptions](https://sunnykumar-dev-105.github.io/#iitf) · [Source and interfaces](https://github.com/sunnykumar-dev-105/iitf-campus) · [Data and methods](https://github.com/sunnykumar-dev-105/iitf-campus/blob/main/RESEARCH.md)
 
@@ -21,6 +54,12 @@ The 13-case fan analysis asks whether an individual proposal qualifies. A separa
 I adapted the campus planning core for a hierarchy of postal offices. The design compares peers, tracks missing evidence in BRSR reporting and protects service availability, on-time delivery and accessibility. The original SIH1754 team work included the app and AI chatbot. The research extension tests an explicit service constraint.
 
 In the fictional five-office scenario, a financial-only plan leaves three service gaps. Maintaining service needs at least ₹1,85,000 and 44 staff hours. A lower budget requires a conversation about feasibility before ranking the projects.
+
+In the Android emulator, on-device OCR extracted volume, odometer and date from a fictional fuel receipt. The total required manual entry. Branch-level access and peer comparisons keep network reporting sensitive to local operating conditions.
+
+**225 reported local passes** (113 backend, 33 web unit, 39 browser and 40 Flutter). [All 8 CI jobs passed](https://github.com/sunnykumar-dev-105/post4planet/actions/runs/52246096610) at `16d86fe`.
+
+[Web app](https://post4planet.pages.dev/app/) · [Mobile](https://post4planet.pages.dev/mobile/) · [GitHub](https://github.com/sunnykumar-dev-105/post4planet/tree/dev/0.3) · [Paper](https://sunnykumar-dev-105.github.io/documents/Post4Planet_Research_Working_Paper.pdf) · [Android releases](https://github.com/sunnykumar-dev-105/post4planet/releases)
 
 [Project website](https://post4planet.pages.dev/) · [Try the budget](https://sunnykumar-dev-105.github.io/#post) · [Source and interfaces](https://github.com/sunnykumar-dev-105/post4planet) · [Scenario inputs](https://github.com/sunnykumar-dev-105/post4planet/blob/main/research/scenario.json)
 
@@ -38,30 +77,15 @@ I designed three linked experiences. Witness grounds a scenario in a place and y
 
 **Research question.** Can a student transfer a science concept independently while learning to express it in English?
 
-I designed a study workflow for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The lesson presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
+I mentored the student who built this study tool for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The lesson presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
 
-Two concept checks and two English checks each admit three ordinary responses. I checked all 81 combinations for each of three presentation preferences. The next experiment would hold study time constant and measure an unfamiliar problem and an unaided English explanation separately.
+Two concept checks and two English checks each admit three ordinary responses. The routing audit checks all 81 combinations for each of three presentation preferences. The next experiment would hold study time constant and measure an unfamiliar problem and an unaided English explanation separately.
 
 [Explore the lesson](https://sunnykumar-dev-105.github.io/#jigyasa) · [Reproduce the audit](https://github.com/sunnykumar-dev-105/jigyasa/blob/main/docs/route-audit.mjs) · [Learning app](https://jigyasa.skapps105.workers.dev/)
-
-## WOVO Love
-
-I studied changing patterns in how people meet and the role of reciprocal interest in dating products. I translated that research into a completed three-part product for my employer.
-
-| Interface | Audience and purpose |
-|---|---|
-| Mobile app | Members explore introductions and choose together whether to continue |
-| Staff console | Staff handle moderation and safety reviews |
-| Public website | Visitors learn how the experience works and find support |
-
-## Healthcare automation
-
-I planned how an appointment request could move from intake to patient identification, visit review, booking or changes, and confirmation. My two delivered services covered patient search and encounter history. Scheduling and communication were part of the wider automation plan.
-
-[Explore the illustrative workflow](https://sunnykumar-dev-105.github.io/#ecw) · [Explore WOVO Love](https://sunnykumar-dev-105.github.io/#wovo)
 
 ## Earlier engineering experience
 
 - **Sambin Technologies** · Point-of-sale workflows spanning inventory, customer records, checkout and receipts in Flutter and Firebase.
 - **Catoff** · Frontend, backend and API integration for a peer-to-peer challenge product.
 - [FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · Real-estate lead capture and follow-up. [Original product demonstration](https://www.youtube.com/watch?v=o9TSi1aqADM).
+
