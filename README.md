@@ -53,7 +53,7 @@ Four diagnostic answers and three presentation choices give **243 combinations**
 - [FHAIDA CRM](https://github.com/sunnykumar-dev-105/FHaiDA_CRM) · Flutter and Firebase prototype for property leads and follow-ups. Cisco thingQbator finalist.
 - [Postal ESG app](https://github.com/sunnykumar-dev-105/esg-app) · Historical mobile resource reporting prototype.
 - AmyR at Sambin Technologies · Point of sale, inventory and receipts. Catoff · Peer-to-peer challenge application.
-- Chegg · Physics and mathematics explanations. B.Tech in Computer Science and Engineering.
+- Chegg · Computer Science and Advanced Physics subject expert. B.Tech in Computer Science and Engineering.
 
 </details>
 
