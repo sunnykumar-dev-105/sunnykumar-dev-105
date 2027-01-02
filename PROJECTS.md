@@ -70,7 +70,7 @@ I designed three linked experiences. Witness grounds a scenario in a place and y
 
 **Research question.** Can a student transfer a subject concept independently while learning to express it in English?
 
-I mentored the student who built this cross-subject adaptive learning tool for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The diagnosis guides a personalized learning path that presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
+I independently conceived, researched, designed and built this cross-subject adaptive learning tool for grades 6–12. Learners bring textbook material, correct text extracted in their browser, answer four diagnostic prompts and select a preferred explanation format. The diagnosis guides a personalized learning path that presents the idea in a familiar language, then builds toward English vocabulary and independent practice. Notes preserve the material for later review.
 
 Two concept checks and two English checks each admit three ordinary responses. The routing audit checks all 81 combinations for each of three presentation preferences. The next experiment would hold study time constant and measure an unfamiliar problem and an unaided English explanation separately.
 
