@@ -40,7 +40,7 @@ The awards recognize the original team entries. The December 2026 research exten
 
 ## 03 &nbsp; Education
 
-[**Jigyasa**](https://jigyasa.skapps105.workers.dev/) · I independently conceived, researched, designed and built Jigyasa, a cross-subject multilingual learning platform for grades 6–12. It diagnoses subject knowledge and language comprehension, then adapts explanations, examples, practice and revision to the learner’s needs so that language acquisition does not become a barrier to learning.
+[**Jigyasa**](https://jigyasa.skapps105.workers.dev/) · I researched, designed and built Jigyasa, a cross-subject multilingual learning platform for grades 6–12. It diagnoses subject knowledge and language comprehension, then adapts explanations, examples, practice and revision to the learner’s needs so that language acquisition does not become a barrier to learning.
 
 | Bring a textbook or photo | Check the concept | Explore an electric field |
 |---|---|---|
